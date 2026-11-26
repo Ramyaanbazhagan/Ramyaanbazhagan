@@ -1,5 +1,5 @@
-<h1 align="center">Ramya Anbazhagan</h1>
-<h3 align="center">AI Researcher | MTech AI & DS | B.E CSE</h3>
+<h1 align="center">A.K Ramya</h1>
+<h3 align="center">MTech AI & DS | B.E CSE</h3>
 <p align="center"><i>Machine Learning · Deep Learning · NLP · Computer Vision · Explainable AI · Knowledge Graphs</i></p>
 
 <p align="center">
