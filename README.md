@@ -16,6 +16,7 @@
 - 🔍 Exploring **Knowledge Representation and Reasoning (KRR)**, **Explainable AI (XAI)**, **Soft Computing**, and **Data Visualization**
 - 💬 Ask me about **AI, Knowledge Graphs, RDF Triples, NLP, Deep Learning, and Data Science**
 - 🌐 Portfolio: **ramyaanbazhagan.github.io/portfolio**
+- 🌐 Portfolio: [Visit My Portfolio](https://ramyaanbazhagan.github.io/portfolio/)
 - 📫 Contact me: **ramyaanbazhagan@gmail.com**
 
 ---
