@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ramya Anbazhagan</h1>
-<h3 align="center">AI Researcher | MTech AI & DS | Builder of Reasoning Systems & Conscious AI</h3>
+<h3 align="center">AI Researcher | MTech AI & DS | B.E CSE</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Ramyaanbazhagan&label=Profile%20views&color=0e75b6&style=flat" alt="Ramyaanbazhagan" />
@@ -8,9 +8,9 @@
 ---
 
 ## 🧑‍💻 About Me
-- 🎓 I’m pursuing **MTech in Artificial Intelligence & Data Science**
-- 🤖 I’m currently building **ReasonBot**: A multi-domain reasoning chatbot using RDF triples, voice interaction, and visual explanations
-- 🧠 I’m working on advanced AI projects like:
+- 🎓**MTech in Artificial Intelligence & Data Science**
+- 🤖 **ReasonBot**: A multi-domain reasoning chatbot using RDF triples, voice interaction, and visual explanations
+- 🧠 I worked on advanced AI projects like:
    - **Conscious AI** – Meta-reasoning based AI that can think about its own thinking
    - **AI-Generated Synthetic Personalities (Digital Souls)**
 - 🔍 Exploring **Knowledge Representation and Reasoning (KRR)**, **Explainable AI (XAI)**, **Soft Computing**, and **Data Visualization**
