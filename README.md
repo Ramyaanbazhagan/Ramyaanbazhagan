@@ -53,9 +53,7 @@ I develop intelligent, data-driven solutions through hands-on work with AI appli
 | **Grad-CAM Thermal Weapon Detection** (May 2026) | Grad-CAM enhanced thermal weapon detection system for X-ray and infrared images, achieving 92% accuracy on 5,000+ images.|[link](https://github.com/Ramyaanbazhagan/Thermal-Weapon-Detection-GradCAM) |
 | **Decoding Emotions in Literature** (Apr 2026) | NLP and deep learning model that analyzes emotional patterns in literary texts. |[link](https://github.com/Ramyaanbazhagan/Decoding-Emotions-in-Literature---NLP-and-Deep-Learning-Approaches?utm_source=chatgpt.com) |
 | **Conscious AI** | Meta-reasoning based AI that thinks about its own thinking. | [Repository](https://github.com/Ramyaanbazhagan/Conscious-AI) |
-| **Digital Souls** | AI-generated synthetic personalities with customizable knowledge and behaviors. | [Repository](https://github.com/Ramyaanbazhagan/Digital-Souls) |
-| **CNN from Scratch** | Convolutional Neural Networks built from scratch using Python and NumPy. | [Repository](https://github.com/Ramyaanbazhagan/CNN-From-Scratch) |
-| **Data Science Projects** | Hands-on projects in data analysis, visualization and machine learning. | [Repository](https://github.com/Ramyaanbazhagan/Data-Science-Projects) |
+| **Cosmetics Healthcare Data Analysis using Clustering** | Built an end-to-end ML pipeline that ranks features using Mutual Information, compresses data with PCA, and uncovers product groups via KMeans clustering. | [link](https://github.com/Ramyaanbazhagan/Cosmetics-Feature-Selection-PCA-KMeans) |
 
 ### More Projects & Research
 
