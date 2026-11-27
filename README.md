@@ -50,7 +50,7 @@ I develop intelligent, data-driven solutions through hands-on work with AI appli
 |---------|-------------|------|
 | **ReasonBot** | Multi-domain, explainable RDF-based reasoning chatbot with voice interaction, visual explanations and multi-hop inference for natural language queries. | [Repository](https://github.com/Ramyaanbazhagan/ReasonBot) |
 | **Resurrective Neural Persona** (Jul 2026) | AI-driven vocal reconstruction of a deceased companion: a conversational system combining semantic memory retrieval, persona modeling, emotion-aware response generation and multimodal voice synthesis using transformer-based language models. | [Add repo link] |
-| **Grad-CAM Thermal Weapon Detection** (May 2026) | Grad-CAM enhanced thermal weapon detection system for X-ray and infrared images, achieving 92% accuracy on 5,000+ images. | [link] (https://github.com/Ramyaanbazhagan/Thermal-Weapon-Detection-GradCAM) |
+| **Grad-CAM Thermal Weapon Detection** (May 2026) | Grad-CAM enhanced thermal weapon detection system for X-ray and infrared images, achieving 92% accuracy on 5,000+ images.|[link](https://github.com/Ramyaanbazhagan/Thermal-Weapon-Detection-GradCAM) |
 | **Decoding Emotions in Literature** (Apr 2026) | NLP and deep learning model that analyzes emotional patterns in literary texts. |[link](https://github.com/Ramyaanbazhagan/Decoding-Emotions-in-Literature---NLP-and-Deep-Learning-Approaches?utm_source=chatgpt.com) |
 | **Conscious AI** | Meta-reasoning based AI that thinks about its own thinking. | [Repository](https://github.com/Ramyaanbazhagan/Conscious-AI) |
 | **Digital Souls** | AI-generated synthetic personalities with customizable knowledge and behaviors. | [Repository](https://github.com/Ramyaanbazhagan/Digital-Souls) |
