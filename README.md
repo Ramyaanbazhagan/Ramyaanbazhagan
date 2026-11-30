@@ -49,10 +49,10 @@ I develop intelligent, data-driven solutions through hands-on work with AI appli
 | Project | Description | Link |
 |---------|-------------|------|
 | **ReasonBot** | Multi-domain, explainable RDF-based reasoning chatbot with voice interaction, visual explanations and multi-hop inference for natural language queries. | [link](https://github.com/Ramyaanbazhagan/ReasonBot-An-Explainable-RDF-Based-Multi-Hop-Reasoning-System-for-Natural-Language-Queries.) |
-| **Resurrective Neural Persona** (Jul 2026) | AI-driven vocal reconstruction of a deceased companion: a conversational system combining semantic memory retrieval, persona modeling, emotion-aware response generation and multimodal voice synthesis using transformer-based language models. | [Add repo link] |
-| **Grad-CAM Thermal Weapon Detection** (May 2026) | Grad-CAM enhanced thermal weapon detection system for X-ray and infrared images, achieving 92% accuracy on 5,000+ images.|[link](https://github.com/Ramyaanbazhagan/Thermal-Weapon-Detection-GradCAM) |
-| **Decoding Emotions in Literature** (Apr 2026) | NLP and deep learning model that analyzes emotional patterns in literary texts. |[link](https://github.com/Ramyaanbazhagan/Decoding-Emotions-in-Literature---NLP-and-Deep-Learning-Approaches?utm_source=chatgpt.com) |
-| **Cosmetics Healthcare Data Analysis using Clustering** | Built an end-to-end ML pipeline that ranks features using Mutual Information, compresses data with PCA, and uncovers product groups via KMeans clustering. | [link](https://github.com/Ramyaanbazhagan/Cosmetics-Feature-Selection-PCA-KMeans) |
+| **Resurrective Neural Persona** (May 2026) | AI-driven vocal reconstruction of a deceased companion: a conversational system combining semantic memory retrieval, persona modeling, emotion-aware response generation and multimodal voice synthesis using transformer-based language models. | [Add repo link] |
+| **Grad-CAM Thermal Weapon Detection** (March 2026) | Grad-CAM enhanced thermal weapon detection system for X-ray and infrared images, achieving 92% accuracy on 5,000+ images.|[link](https://github.com/Ramyaanbazhagan/Thermal-Weapon-Detection-GradCAM) |
+| **Decoding Emotions in Literature** (Feb 2026) | NLP and deep learning model that analyzes emotional patterns in literary texts. |[link](https://github.com/Ramyaanbazhagan/Decoding-Emotions-in-Literature---NLP-and-Deep-Learning-Approaches?utm_source=chatgpt.com) |
+| **Cosmetics Healthcare Data Analysis using Clustering** (April 2026)| Built an end-to-end ML pipeline that ranks features using Mutual Information, compresses data with PCA, and uncovers product groups via KMeans clustering. | [link](https://github.com/Ramyaanbazhagan/Cosmetics-Feature-Selection-PCA-KMeans) |
 
 ### More Projects & Research
 
